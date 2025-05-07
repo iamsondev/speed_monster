@@ -21,7 +21,7 @@ const Subscription = () => {
   return (
     <div>
       <h2>Total - {subscription.length}plan found</h2>
-      <div>
+      <div className='grid grid-cols-3'>
           {
             subscription.map((plan) => <SubscriptionCard key={plan.id} plan={plan}></SubscriptionCard>)
           }

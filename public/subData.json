@@ -8,9 +8,9 @@
     "author": {
       "name": "Speed Monster",
       "published_date": "2025-05-07T00:00:00.000Z",
-      "img": "https://speedmonster.com/images/logo.png"
+      "img": ""
     },
-    "thumbnail_url": "https://speedmonster.com/images/plan-home-lite.png",
+    "thumbnail_url": "https://i.ibb.co.com/jkfk5k7P/card-1.jpg",
     "image_url": "https://speedmonster.com/images/plan-home-lite.png",
     "details": "Designed for casual browsing, email, and social media. Affordable and reliable.",
     "tags": ["home", "light-use", "casual"],
@@ -29,7 +29,7 @@
       "published_date": "2025-05-07T00:00:00.000Z",
       "img": "https://speedmonster.com/images/logo.png"
     },
-    "thumbnail_url": "https://speedmonster.com/images/plan-gaming-storm.png",
+    "thumbnail_url": "https://i.ibb.co.com/sdKtwFz5/gaming-2.jpg",
     "image_url": "https://speedmonster.com/images/plan-gaming-storm.png",
     "details": "Get the edge in competitive gaming with super-fast, stable connections.",
     "tags": ["gaming", "pro", "low-latency"],
@@ -48,7 +48,7 @@
       "published_date": "2025-05-07T00:00:00.000Z",
       "img": "https://speedmonster.com/images/logo.png"
     },
-    "thumbnail_url": "https://speedmonster.com/images/plan-startup.png",
+    "thumbnail_url": "https://i.ibb.co.com/PfZZYYC/card-4.jpg",
     "image_url": "https://speedmonster.com/images/plan-startup.png",
     "details": "Balanced speed and uptime, ideal for small offices or co-working hubs.",
     "tags": ["startup", "office", "entrepreneur"],
@@ -67,7 +67,7 @@
       "published_date": "2025-05-07T00:00:00.000Z",
       "img": "https://speedmonster.com/images/logo.png"
     },
-    "thumbnail_url": "https://speedmonster.com/images/plan-campus.png",
+    "thumbnail_url": "https://i.ibb.co.com/bgKF747R/card-5.jpg",
     "image_url": "https://speedmonster.com/images/plan-campus.png",
     "details": "High-speed internet designed for online classes, research, and collaboration tools.",
     "tags": ["student", "education", "affordable"],
@@ -86,7 +86,7 @@
       "published_date": "2025-05-07T00:00:00.000Z",
       "img": "https://speedmonster.com/images/logo.png"
     },
-    "thumbnail_url": "https://speedmonster.com/images/plan-infinity-max.png",
+    "thumbnail_url": "https://i.ibb.co.com/pBfhWNkj/unlimited-internet.jpg",
     "image_url": "https://speedmonster.com/images/plan-infinity-max.png",
     "details": "For heavy internet users—stream, download, and work at peak performance with no limits.",
     "tags": ["unlimited", "premium", "streaming"],
@@ -105,7 +105,7 @@
       "published_date": "2025-05-07T00:00:00.000Z",
       "img": "https://speedmonster.com/images/logo.png"
     },
-    "thumbnail_url": "https://speedmonster.com/images/plan-weekend-flex.png",
+    "thumbnail_url": "https://i.ibb.co.com/8DLtYqqq/weekend.jpg",
     "image_url": "https://speedmonster.com/images/plan-weekend-flex.png",
     "details": "Short-term plan for weekends—ideal for binge-watching and video calls.",
     "tags": ["weekend", "temporary", "high-speed"],

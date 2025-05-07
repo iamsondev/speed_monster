@@ -19,12 +19,10 @@ const HomeLayout = () => {
         <aside className='col-span-2'>
           <LeftAside></LeftAside>
         </aside>
-        <section className='col-span-8'>
+        <section className='col-span-10'>
           <Outlet></Outlet>
         </section>
-        <aside className='col-span-2'>
-          <RightAside></RightAside>
-        </aside>
+        
       </main>
 
       <footer>
