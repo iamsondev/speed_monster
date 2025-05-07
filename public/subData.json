@@ -1,0 +1,164 @@
+[
+  {
+    "id": "a1b2c3d4e5f6g7h8i9j0k001",
+    "category_id": 1,
+    "title": "Basic Plan – Affordable Home Wi-Fi",
+    "rating": { "number": 4, "badge": "popular" },
+    "total_view": 3421,
+    "author": {
+      "name": "Speed Monster",
+      "published_date": "2025-05-01T00:00:00.000Z",
+      "img": "https://speedmonster.com/images/logo.png"
+    },
+    "thumbnail_url": "https://speedmonster.com/images/plan-basic.png",
+    "image_url": "https://speedmonster.com/images/plan-basic.png",
+    "details": "Perfect for light users—great for browsing and video calls. Enjoy seamless connectivity at a low cost.",
+    "tags": ["home", "wifi", "basic", "budget"],
+    "others": { "is_today_pick": true, "is_trending": false },
+    "production": true
+  },
+  {
+    "id": "a1b2c3d4e5f6g7h8i9j0k002",
+    "category_id": 1,
+    "title": "Family Pack – Shared Home Wi-Fi",
+    "rating": { "number": 4.5, "badge": "hot" },
+    "total_view": 5812,
+    "author": {
+      "name": "Speed Monster",
+      "published_date": "2025-05-01T00:00:00.000Z",
+      "img": "https://speedmonster.com/images/logo.png"
+    },
+    "thumbnail_url": "https://speedmonster.com/images/plan-family.png",
+    "image_url": "https://speedmonster.com/images/plan-family.png",
+    "details": "Designed for families and shared apartments—stream, work, and browse with no interruptions.",
+    "tags": ["family", "multi-user", "wifi"],
+    "others": { "is_today_pick": false, "is_trending": true },
+    "production": true
+  },
+  {
+    "id": "a1b2c3d4e5f6g7h8i9j0k003",
+    "category_id": 2,
+    "title": "Gamer's Edge – High-Speed Gaming Wi-Fi",
+    "rating": { "number": 5, "badge": "trending" },
+    "total_view": 9275,
+    "author": {
+      "name": "Speed Monster",
+      "published_date": "2025-05-01T00:00:00.000Z",
+      "img": "https://speedmonster.com/images/logo.png"
+    },
+    "thumbnail_url": "https://speedmonster.com/images/plan-gamer.png",
+    "image_url": "https://speedmonster.com/images/plan-gamer.png",
+    "details": "Optimized for low-latency online gaming with blazing speeds and unlimited sessions.",
+    "tags": ["gaming", "high-speed", "low-latency"],
+    "others": { "is_today_pick": true, "is_trending": true },
+    "production": true
+  },
+  {
+    "id": "a1b2c3d4e5f6g7h8i9j0k004",
+    "category_id": 3,
+    "title": "Business Pro – Corporate Internet Solution",
+    "rating": { "number": 4.2, "badge": "top-rated" },
+    "total_view": 3640,
+    "author": {
+      "name": "Speed Monster",
+      "published_date": "2025-05-01T00:00:00.000Z",
+      "img": "https://speedmonster.com/images/logo.png"
+    },
+    "thumbnail_url": "https://speedmonster.com/images/plan-business.png",
+    "image_url": "https://speedmonster.com/images/plan-business.png",
+    "details": "High-performance Wi-Fi for startups and enterprises with priority support and uptime guarantees.",
+    "tags": ["business", "corporate", "enterprise"],
+    "others": { "is_today_pick": false, "is_trending": false },
+    "production": true
+  },
+  {
+    "id": "a1b2c3d4e5f6g7h8i9j0k005",
+    "category_id": 4,
+    "title": "Student Saver – Budget Internet for Students",
+    "rating": { "number": 4.8, "badge": "student-fav" },
+    "total_view": 7771,
+    "author": {
+      "name": "Speed Monster",
+      "published_date": "2025-05-01T00:00:00.000Z",
+      "img": "https://speedmonster.com/images/logo.png"
+    },
+    "thumbnail_url": "https://speedmonster.com/images/plan-student.png",
+    "image_url": "https://speedmonster.com/images/plan-student.png",
+    "details": "Affordable, reliable Wi-Fi perfect for remote learning and online classes.",
+    "tags": ["student", "education", "budget"],
+    "others": { "is_today_pick": true, "is_trending": true },
+    "production": true
+  },
+  {
+    "id": "a1b2c3d4e5f6g7h8i9j0k006",
+    "category_id": 5,
+    "title": "Ultra Unlimited – No Limits, Just Speed",
+    "rating": { "number": 4.9, "badge": "premium" },
+    "total_view": 9822,
+    "author": {
+      "name": "Speed Monster",
+      "published_date": "2025-05-01T00:00:00.000Z",
+      "img": "https://speedmonster.com/images/logo.png"
+    },
+    "thumbnail_url": "https://speedmonster.com/images/plan-ultra.png",
+    "image_url": "https://speedmonster.com/images/plan-ultra.png",
+    "details": "Unlimited speed and data with no caps—perfect for data-heavy households and streamers.",
+    "tags": ["unlimited", "streaming", "premium"],
+    "others": { "is_today_pick": false, "is_trending": true },
+    "production": true
+  },
+  {
+    "id": "a1b2c3d4e5f6g7h8i9j0k007",
+    "category_id": 1,
+    "title": "Weekend Boost – Short-Term High-Speed",
+    "rating": { "number": 3.8, "badge": "limited" },
+    "total_view": 1440,
+    "author": {
+      "name": "Speed Monster",
+      "published_date": "2025-05-03T00:00:00.000Z",
+      "img": "https://speedmonster.com/images/logo.png"
+    },
+    "thumbnail_url": "https://speedmonster.com/images/plan-weekend.png",
+    "image_url": "https://speedmonster.com/images/plan-weekend.png",
+    "details": "Perfect for weekend work-from-home or binge sessions. Short-term, high-speed access.",
+    "tags": ["weekend", "short-term", "boost"],
+    "others": { "is_today_pick": true, "is_trending": false },
+    "production": true
+  },
+  {
+    "id": "a1b2c3d4e5f6g7h8i9j0k008",
+    "category_id": 3,
+    "title": "Office Lite – Small Business Starter",
+    "rating": { "number": 4.0, "badge": "new" },
+    "total_view": 2385,
+    "author": {
+      "name": "Speed Monster",
+      "published_date": "2025-05-03T00:00:00.000Z",
+      "img": "https://speedmonster.com/images/logo.png"
+    },
+    "thumbnail_url": "https://speedmonster.com/images/plan-office-lite.png",
+    "image_url": "https://speedmonster.com/images/plan-office-lite.png",
+    "details": "Ideal for startups or co-working spaces—balanced speed and affordability.",
+    "tags": ["office", "startup", "wifi"],
+    "others": { "is_today_pick": false, "is_trending": false },
+    "production": true
+  },
+  {
+    "id": "a1b2c3d4e5f6g7h8i9j0k009",
+    "category_id": 2,
+    "title": "Pro Gamer+ – Tournament Grade Internet",
+    "rating": { "number": 5, "badge": "elite" },
+    "total_view": 10342,
+    "author": {
+      "name": "Speed Monster",
+      "published_date": "2025-05-03T00:00:00.000Z",
+      "img": "https://speedmonster.com/images/logo.png"
+    },
+    "thumbnail_url": "https://speedmonster.com/images/plan-pro-gamer.png",
+    "image_url": "https://speedmonster.com/images/plan-pro-gamer.png",
+    "details": "Built for esports, streamers, and pro gamers who need zero lag and max throughput.",
+    "tags": ["gaming", "esports", "pro"],
+    "others": { "is_today_pick": true, "is_trending": true },
+    "production": true
+  }
+]

@@ -1,18 +1,35 @@
 import { createBrowserRouter } from "react-router";
+import Home from "../Pages/Home";
+import Navbar from "../Components/Header/Navbar";
+import Subscription from "../Components/subscription/Subscription";
+import AuthLayout from "./AuthLayout";
 import HomeLayout from "../Layouts/HomeLayout";
+import Categories from "../Components/Category/Categories";
 
 const router = createBrowserRouter(
   [
     {
       path:"/",
-      element: <HomeLayout></HomeLayout>
+      Component:HomeLayout,
+      children:[
+        {
+          path:"",
+          element:<Home></Home>
+        },
+        {
+          path:"/category/:id",
+          Component:Categories,
+         
+        }
+      ]
     },
     {
-      path:"/auth",
-      element: <h2>Authentication Layout</h2>
+      path: "/auth",
+      Component:AuthLayout,
+     
     },
     {
-      path:"/subscription",
+      path:"subscription",
       element: <h2>Subscription Layout</h2>
     },
     {
