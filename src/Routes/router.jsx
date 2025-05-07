@@ -19,6 +19,7 @@ const router = createBrowserRouter(
         {
           path:"/category/:id",
           Component:Subscription,
+          loader:() => fetch("/subData.json")
          
         }
       ]
