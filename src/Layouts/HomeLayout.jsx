@@ -2,18 +2,25 @@ import React from 'react';
 import { Outlet } from 'react-router';
 import Navbar from '../Components/Header/Navbar';
 import Footer from '../Components/Footer/Footer';
+import Slider from '../Components/Banner/Slider';
 
 
 const HomeLayout = () => {
   return (
     <div>
-        <header>
-           <Navbar></Navbar>
-        </header>
-         <Outlet></Outlet>
-        <footer>
-             <Footer></Footer>
-        </footer>
+      <header>
+        <Navbar></Navbar>
+      </header>
+      <main>
+        
+         <Slider></Slider>
+        
+        <Outlet></Outlet>
+      </main>
+
+      <footer>
+        <Footer></Footer>
+      </footer>
     </div>
   );
 };
