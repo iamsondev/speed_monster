@@ -1,10 +1,10 @@
 import { createBrowserRouter } from "react-router";
 import Home from "../Pages/Home";
 import Navbar from "../Components/Header/Navbar";
-import Subscription from "../Components/subscription/Subscription";
 import AuthLayout from "./AuthLayout";
 import HomeLayout from "../Layouts/HomeLayout";
 import Categories from "../Components/Category/Categories";
+import Subscription from "../Components/subscription/Subscription";
 
 const router = createBrowserRouter(
   [
@@ -18,7 +18,7 @@ const router = createBrowserRouter(
         },
         {
           path:"/category/:id",
-          Component:Categories,
+          Component:Subscription,
          
         }
       ]

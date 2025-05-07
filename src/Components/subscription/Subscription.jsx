@@ -1,13 +1,11 @@
 import React from 'react';
-import { useLoaderData } from 'react-router';
+import { useParams } from 'react-router';
 
 const Subscription = () => {
+  const {id} = useParams();
+  console.log(id)
+  return <div>Subscription - {id}</div>
   
-  return (
-    <div>
-       subscription
-    </div>
-  );
 };
 
 export default Subscription;
