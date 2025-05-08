@@ -13,7 +13,8 @@ const SubscriptionCard = ({ plan }) => {
     <div className="hero-overlay bg-opacity-100"></div>
     <div className="hero-content text-neutral-content text-center">
       <div className="max-w-md">
-        <h1 className="mb-5 text-3xl font-bold text-white">{plan.title}</h1>
+        <h1 className="mb-5 text-xl font-bold text-yellow-400">{plan.title}</h1>
+        <p className='text-4xl text-emerald-300 font-bold'>{plan.price}</p>
         <p className="mb-5 text-4xl font-bold text-yellow-300 ">
           {plan.mbps}Mbps
         </p>

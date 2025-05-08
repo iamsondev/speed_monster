@@ -16,7 +16,8 @@
     "tags": ["home", "light-use", "casual"],
     "others": { "is_today_pick": true, "is_trending": false },
     "mbps": 10,
-    "production": true
+    "production": true,
+    "price": "৳525"
   },
   {
     "id": "spm011",
@@ -35,7 +36,8 @@
     "tags": ["gaming", "pro", "low-latency"],
     "others": { "is_today_pick": true, "is_trending": true },
     "mbps": 30,
-    "production": true
+    "production": true,
+    "price": "৳625"
   },
   {
     "id": "spm012",
@@ -54,7 +56,8 @@
     "tags": ["startup", "office", "entrepreneur"],
     "others": { "is_today_pick": false, "is_trending": false },
     "mbps": 50,
-    "production": true
+    "production": true,
+    "price": "৳725"
   },
   {
     "id": "spm013",
@@ -67,13 +70,14 @@
       "published_date": "2025-05-07T00:00:00.000Z",
       "img": "https://speedmonster.com/images/logo.png"
     },
-    "thumbnail_url":"https://i.ibb.co.com/DHYjsV4f/thumb-4.jpg",
+    "thumbnail_url": "https://i.ibb.co.com/DHYjsV4f/thumb-4.jpg",
     "image_url": "https://speedmonster.com/images/plan-campus.png",
     "details": "High-speed internet designed for online classes, research, and collaboration tools.",
     "tags": ["student", "education", "affordable"],
     "others": { "is_today_pick": true, "is_trending": true },
     "mbps": 60,
-    "production": true
+    "production": true,
+    "price": "৳825"
   },
   {
     "id": "spm014",
@@ -92,7 +96,8 @@
     "tags": ["unlimited", "premium", "streaming"],
     "others": { "is_today_pick": false, "is_trending": true },
     "mbps": 100,
-    "production": true
+    "production": true,
+    "price": "৳925"
   },
   {
     "id": "spm015",
@@ -105,12 +110,13 @@
       "published_date": "2025-05-07T00:00:00.000Z",
       "img": "https://speedmonster.com/images/logo.png"
     },
-    "thumbnail_url":"https://i.ibb.co.com/0jB4D9jF/thumb-6.jpg",
+    "thumbnail_url": "https://i.ibb.co.com/0jB4D9jF/thumb-6.jpg",
     "image_url": "https://speedmonster.com/images/plan-weekend-flex.png",
     "details": "Short-term plan for weekends—ideal for binge-watching and video calls.",
     "tags": ["weekend", "temporary", "high-speed"],
     "others": { "is_today_pick": false, "is_trending": false },
     "mbps": 40,
-    "production": true
+    "production": true,
+    "price": "৳1025"
   }
 ]
