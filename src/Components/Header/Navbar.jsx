@@ -1,4 +1,5 @@
 import React from 'react';
+import { NavLink } from 'react-router';
 
 const Navbar = () => {
   return (
@@ -8,9 +9,10 @@ const Navbar = () => {
       </div>
       <div>
            <ul  className='flex flex-row gap-5'>
-               <li>Home</li>
-               <li>About</li>
-               <li>Services</li>
+                <NavLink to="/">Home</NavLink>
+                <NavLink to="/">About</NavLink>
+                <NavLink to="/">Services</NavLink>
+               
            </ul>
       </div>
     <div>
