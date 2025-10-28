@@ -5,11 +5,6 @@
     "title": "Home Lite – Everyday Browsing",
     "rating": { "number": 4.0, "badge": "popular" },
     "total_view": 3105,
-    "author": {
-      "name": "Speed Monster",
-      "published_date": "2025-05-07T00:00:00.000Z",
-      "img": ""
-    },
     "thumbnail_url": "https://i.ibb.co.com/vCBwkZDp/thumb.jpg",
     "image_url": "https://speedmonster.com/images/plan-home-lite.png",
     "details": "Designed for casual browsing, email, and social media. Affordable and reliable.",
@@ -17,7 +12,12 @@
     "others": { "is_today_pick": true, "is_trending": false },
     "mbps": 10,
     "production": true,
-    "price": "৳525"
+    "price": "৳525",
+    "vat": "5%",
+    "installation_fee": "৳500",
+    "youtube_speed": "100Mbps",
+    "facebook_speed": "100Mbps",
+    "bdix_speed": "100Mbps"
   },
   {
     "id": "spm011",
@@ -25,11 +25,6 @@
     "title": "Gaming Storm – Zero Lag",
     "rating": { "number": 5.0, "badge": "elite" },
     "total_view": 12230,
-    "author": {
-      "name": "Speed Monster",
-      "published_date": "2025-05-07T00:00:00.000Z",
-      "img": "https://speedmonster.com/images/logo.png"
-    },
     "thumbnail_url": "https://i.ibb.co.com/sd3FznxN/game-thumnal.jpg",
     "image_url": "https://speedmonster.com/images/plan-gaming-storm.png",
     "details": "Get the edge in competitive gaming with super-fast, stable connections.",
@@ -37,7 +32,12 @@
     "others": { "is_today_pick": true, "is_trending": true },
     "mbps": 30,
     "production": true,
-    "price": "৳625"
+    "price": "৳625",
+    "vat": "5%",
+    "installation_fee": "৳500",
+    "youtube_speed": "100Mbps",
+    "facebook_speed": "100Mbps",
+    "bdix_speed": "100Mbps"
   },
   {
     "id": "spm012",
@@ -45,11 +45,6 @@
     "title": "Startup Speed – For New Ventures",
     "rating": { "number": 4.3, "badge": "new" },
     "total_view": 3350,
-    "author": {
-      "name": "Speed Monster",
-      "published_date": "2025-05-07T00:00:00.000Z",
-      "img": "https://speedmonster.com/images/logo.png"
-    },
     "thumbnail_url": "https://i.ibb.co.com/6SqLYPt/thumb3.jpg",
     "image_url": "https://speedmonster.com/images/plan-startup.png",
     "details": "Balanced speed and uptime, ideal for small offices or co-working hubs.",
@@ -57,7 +52,12 @@
     "others": { "is_today_pick": false, "is_trending": false },
     "mbps": 50,
     "production": true,
-    "price": "৳725"
+    "price": "৳725",
+    "vat": "5%",
+    "installation_fee": "৳500",
+    "youtube_speed": "100Mbps",
+    "facebook_speed": "100Mbps",
+    "bdix_speed": "100Mbps"
   },
   {
     "id": "spm013",
@@ -65,11 +65,6 @@
     "title": "Campus Connect – Student Essentials",
     "rating": { "number": 4.6, "badge": "student-fav" },
     "total_view": 7284,
-    "author": {
-      "name": "Speed Monster",
-      "published_date": "2025-05-07T00:00:00.000Z",
-      "img": "https://speedmonster.com/images/logo.png"
-    },
     "thumbnail_url": "https://i.ibb.co.com/DHYjsV4f/thumb-4.jpg",
     "image_url": "https://speedmonster.com/images/plan-campus.png",
     "details": "High-speed internet designed for online classes, research, and collaboration tools.",
@@ -77,7 +72,12 @@
     "others": { "is_today_pick": true, "is_trending": true },
     "mbps": 60,
     "production": true,
-    "price": "৳825"
+    "price": "৳825",
+    "vat": "5%",
+    "installation_fee": "৳500",
+    "youtube_speed": "100Mbps",
+    "facebook_speed": "100Mbps",
+    "bdix_speed": "100Mbps"
   },
   {
     "id": "spm014",
@@ -85,11 +85,6 @@
     "title": "Infinity Max – Unlimited Speed",
     "rating": { "number": 4.9, "badge": "premium" },
     "total_view": 10840,
-    "author": {
-      "name": "Speed Monster",
-      "published_date": "2025-05-07T00:00:00.000Z",
-      "img": "https://speedmonster.com/images/logo.png"
-    },
     "thumbnail_url": "https://i.ibb.co.com/0RT6xjGV/thumb-5.jpg",
     "image_url": "https://speedmonster.com/images/plan-infinity-max.png",
     "details": "For heavy internet users—stream, download, and work at peak performance with no limits.",
@@ -97,7 +92,12 @@
     "others": { "is_today_pick": false, "is_trending": true },
     "mbps": 100,
     "production": true,
-    "price": "৳925"
+    "price": "৳925",
+    "vat": "5%",
+    "installation_fee": "৳500",
+    "youtube_speed": "100Mbps",
+    "facebook_speed": "100Mbps",
+    "bdix_speed": "100Mbps"
   },
   {
     "id": "spm015",
@@ -105,11 +105,6 @@
     "title": "Weekend Flex – Temporary High-Speed",
     "rating": { "number": 3.7, "badge": "limited" },
     "total_view": 1603,
-    "author": {
-      "name": "Speed Monster",
-      "published_date": "2025-05-07T00:00:00.000Z",
-      "img": "https://speedmonster.com/images/logo.png"
-    },
     "thumbnail_url": "https://i.ibb.co.com/0jB4D9jF/thumb-6.jpg",
     "image_url": "https://speedmonster.com/images/plan-weekend-flex.png",
     "details": "Short-term plan for weekends—ideal for binge-watching and video calls.",
@@ -117,6 +112,11 @@
     "others": { "is_today_pick": false, "is_trending": false },
     "mbps": 40,
     "production": true,
-    "price": "৳1025"
+    "price": "৳1025",
+    "vat": "5%",
+    "installation_fee": "৳500",
+    "youtube_speed": "100Mbps",
+    "facebook_speed": "100Mbps",
+    "bdix_speed": "100Mbps"
   }
 ]

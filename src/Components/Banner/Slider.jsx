@@ -2,7 +2,7 @@ import React from 'react';
 
 const Slider = () => {
   return (
-    <div className="carousel w-full">
+    <div className="carousel lg:w-full">
       <div id="slide1" className="carousel-item relative w-full">
         <img
           src="https://i.ibb.co.com/xKsW7nCg/pexels-buro-millennial-636760-1438081.jpg"

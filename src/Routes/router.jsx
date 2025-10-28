@@ -7,6 +7,10 @@ import Categories from "../Components/Category/Categories";
 import Subscription from "../Components/subscription/Subscription";
 import Login from "../Pages/Login";
 import Register from "../Pages/Register";
+import SubscriptionDetails from "../Pages/SubscriptionDetails";
+import PrivateRoute from "../Provider/PrivateRoute";
+import Loading from "../Pages/Loading";
+import About from "../Components/Header/About";
 
 const router = createBrowserRouter(
   [
@@ -19,9 +23,14 @@ const router = createBrowserRouter(
           element:<Home></Home>
         },
         {
+          path:"about",
+          Component:About
+        },
+        {
           path:"/category/:id",
           Component:Subscription,
-          loader:() => fetch("/subData.json")
+          loader:() => fetch("/subData.json"),
+          hydrateFallbackElement:<Loading></Loading>
          
         }
       ]
@@ -42,8 +51,12 @@ const router = createBrowserRouter(
      
     },
     {
-      path:"subscription",
-      element: <h2>Subscription Layout</h2>
+      path:"/subscription-details/:id",
+      element:<PrivateRoute>
+            <SubscriptionDetails></SubscriptionDetails>
+      </PrivateRoute>,
+      loader:() => fetch('/subData.json'),
+       hydrateFallbackElement:<Loading></Loading>
     },
     {
       path:"/*",

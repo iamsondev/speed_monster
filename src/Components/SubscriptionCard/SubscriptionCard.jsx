@@ -1,9 +1,10 @@
 import React from 'react';
+import { Link } from 'react-router';
 
 const SubscriptionCard = ({ plan }) => {
   return (
     <div
-    className="hero w-[370px] m-2"
+    className="hero w-[370px] m-2 rounded-2xl"
     style={{
       backgroundImage: `url(${plan.thumbnail_url})`,
       backgroundSize: "cover",
@@ -18,7 +19,7 @@ const SubscriptionCard = ({ plan }) => {
         <p className="mb-5 text-4xl font-bold text-yellow-300 ">
           {plan.mbps}Mbps
         </p>
-        <button className="btn btn-primary bg-[]">Get Started</button>
+      <Link to={`/subscription-details/${plan.id}`}>  <button className="btn btn-primary bg-[]">view more</button></Link>
       </div>
     </div>
   </div>
